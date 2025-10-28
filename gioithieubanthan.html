@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Hoàng Thanh Thủy</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            margin: 0;
+            padding: 0;
+        }
+        .profile-container {
+            max-width: 480px;
+            margin: 48px auto;
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 6px 24px rgba(140,140,255,0.14);
+            padding: 38px 32px 28px 32px;
+            position: relative;
+        }
+        .avatar {
+            width: 110px;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #a18cd1;
+            margin: 0 auto 18px auto;
+            display: block;
+            box-shadow: 0 2px 12px rgba(160,140,210,0.12);
+        }
+        h1 {
+            text-align: center;
+            color: #7b2ff2;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .info-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px 0;
+            font-size: 1.12em;
+        }
+        .info-list li {
+            margin: 8px 0;
+            color: #333;
+        }
+        .highlight {
+            color: #7b2ff2;
+            font-weight: bold;
+        }
+        .fav-song {
+            background: #f5eaff;
+            padding: 10px 16px;
+            border-radius: 9px;
+            margin: 15px 0;
+            box-shadow: 0 1px 6px rgba(123,47,242,0.08);
+            font-style: italic;
+            font-size: 1.08em;
+        }
+        .contact-block {
+            background: #e0c3fc;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin: 18px 0;
+            color: #333;
+            font-size: 1.08em;
+        }
+        .social-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 0 14px;
+            text-decoration: none;
+            font-size: 1.15em;
+            font-weight: 500;
+            color: #fff;
+            background: linear-gradient(135deg, #7b2ff2 0%, #f357a8 100%);
+            padding: 10px 22px;
+            border-radius: 24px;
+            transition: background 0.18s, box-shadow 0.18s;
+            box-shadow: 0 1px 8px rgba(123,47,242,0.11);
+        }
+        .social-links a:hover {
+            background: linear-gradient(135deg, #f357a8 0%, #7b2ff2 100%);
+        }
+        @media (max-width: 600px) {
+            .profile-container { padding: 17px 6vw 18px 6vw; }
+            .avatar { width: 78px; height: 78px; }
+            h1 { font-size: 1.4em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <img src="https://i.imgur.com/NzxbQ7R.png" alt="Ảnh đại diện Hoàng Thanh Thủy" class="avatar">
+        <h1>Hoàng Thanh Thủy</h1>
+        <ul class="info-list">
+            <li><span class="highlight">Ngày sinh:</span> 11/09/2008</li>
+            <li><span class="highlight">Nơi ở:</span> Chuyên Mỹ, Hà Nội</li>
+            <li><span class="highlight">Trường:</span> THPT Phú Xuyên A</li>
+            <li><span class="highlight">Lớp:</span> 12A2</li>
+        </ul>
+        <div class="fav-song">
+            <strong>Bài hát yêu thích:</strong> Đừng lo em đợi
+        </div>
+        <div class="contact-block">
+            <div><strong>SĐT:</strong> 0123 456 789</div>
+            <div><strong>Email:</strong> hoangthanhthuy@example.com</div>
+        </div>
+        <div class="social-links">
+            <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://tiktok.com/" target="_blank" rel="noopener">Tiktok</a>
+        </div>
+    </div>
+</body>
+</html>
